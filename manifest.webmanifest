@@ -1,0 +1,25 @@
+{
+  "name": "Xếp Khối - Block Puzzle",
+  "short_name": "Xếp Khối",
+  "description": "Game xếp khối 3D chơi offline, tự động lưu màn.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf1de",
+  "theme_color": "#fff7ea",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
